@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SMS.API/SMS.API.csproj" DisplayName="SMS.Api" />
+  <Project Path="SMS.Application/SMS.Application.csproj" />
+  <Project Path="SMS.Core/SMS.Core.csproj" />
+  <Project Path="SMS.Infrastructure/SMS.Infrastructure.csproj" />
+</Solution>

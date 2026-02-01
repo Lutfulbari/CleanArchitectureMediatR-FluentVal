@@ -1,0 +1,32 @@
+@SMS.API_HostAddress = http://localhost:5195
+
+GET {{SMS.API_HostAddress}}/api/Sutdent/GetAllStudents/
+Accept: application/json
+
+###
+POST {{SMS.API_HostAddress}}/api/Sutdent/AddStudent/
+Accept: application/json
+Content-type: application/json
+{
+  "name": "LutfulBariMusa",
+  "Class": "Ten",
+  "FatherName": "AbuSayed",
+  "MotherName": "RowshanAraBegum",
+
+}
+###
+
+DELETE {{SMS.API_HostAddress}}/api/Sutdent/DeleteStudent/2
+Accept: application/json
+
+###
+PUT {{SMS.API_HostAddress}}/api/Sutdent/UpdateStudent/
+Accept: application/json
+Content-type: application/json
+{
+  "name": "LutfulBariMusa",
+  "Class": "Ten",
+  "FatherName": "AbuSayed",
+  "MotherName": "RowshanAraBegum",
+
+}
